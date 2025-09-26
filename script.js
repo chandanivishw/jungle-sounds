@@ -3,7 +3,7 @@ let imgLen = img.length;
 for (let i = 0; i < imgLen; i++) {
     img[i].addEventListener("click", () => {
         imgText = img[i].textContent;
-        console.log(imgText);
+        // console.log(imgText);
         playSound(imgText);
 
     })
@@ -11,6 +11,9 @@ for (let i = 0; i < imgLen; i++) {
 
 }
 function playSound(key) {
+    setTimeout(()=>{
+
+   
     switch (key) {
         case "lion":
             let l = new Audio("sounds/lion.mp3");
@@ -78,4 +81,5 @@ function playSound(key) {
             break;    
         default:
     }
+     },100);
 }
